@@ -1,0 +1,68 @@
+:root {
+  --wall: #c2ba83;
+  --floor: #9a935d;
+  --ceiling: #807a4e;
+  --dark: #1a1a10;
+  --ui: #ece7b2;
+  --danger: #b32020;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #0f0f0a;
+  color: var(--ui);
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+#ui {
+  width: min(960px, 95vw);
+  background: rgba(17, 17, 10, 0.9);
+  border: 1px solid #6f6a43;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.6rem;
+  box-shadow: 0 0 20px rgba(220, 215, 145, 0.15);
+}
+
+#ui h1 {
+  margin: 0 0 0.4rem;
+  font-size: 1.25rem;
+}
+
+#ui p {
+  margin: 0.25rem 0;
+}
+
+#status {
+  font-weight: 700;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.45rem 0.8rem;
+  color: var(--ui);
+  background: #4f4a2e;
+  border: 1px solid #9c9561;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #615a37;
+}
+
+#game {
+  width: min(960px, 95vw);
+  height: auto;
+  border: 1px solid #6f6a43;
+  border-radius: 8px;
+  background: #080805;
+  box-shadow: 0 0 24px rgba(219, 210, 128, 0.2);
+}
